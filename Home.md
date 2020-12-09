@@ -23,6 +23,7 @@
   - [Fine-Tuning the Model by Varying the Number of Variables Tried at Each Split](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/4.-Classification-of-Full-Time-Results-Using-Random-Forests#fine-tuning-the-model-by-varying-the-number-of-variables-tried-at-each-split)
   - [Variable Importance](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/4.-Classification-of-Full-Time-Results-Using-Random-Forests#variable-importance)
   - [Partial Dependence Plots](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/4.-Classification-of-Full-Time-Results-Using-Random-Forests#partial-dependence-plots)
+- [Conclusion](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/5.-Conclusion)
 
 ---
 
@@ -53,3 +54,7 @@ Because the result of a match is based on the number of goals each team score, n
 **Which matches were the most/least eventful? Which matches were the most/least balanced between the two teams in it?** The answers to these two questions are just as unpredictable as soccer itself. Sometimes you think a match will be boring and not worth watching but it turns out to be exciting and/or eventful; other times the reverse happens. That is what makes soccer so fun.
 
 **Which team had the best/worst performance record across all 5 seasons?** In the past decade in the EPL, a small subset of teams collectively known as ["The Big Six"](https://www.radiotimes.com/news/sport/football/2020-10-13/premier-league-big-6/) have been dominating in (on-the-pitch) performance (as well as in off-the-pitch power and influence), so I expected these teams to have the best records in most match statistics. On the contrary, the teams that were relegated in each of the 5 seasons should have the worst records.
+
+---
+
+Next: [Data Wrangling](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/2.-Data-Wrangling)
