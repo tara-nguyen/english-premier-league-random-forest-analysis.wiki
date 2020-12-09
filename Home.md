@@ -23,7 +23,9 @@
   - [Fine-Tuning the Model by Varying the Number of Variables Tried at Each Split](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/4.-Classification-of-Full-Time-Results-Using-Random-Forests#fine-tuning-the-model-by-varying-the-number-of-variables-tried-at-each-split)
   - [Variable Importance](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/4.-Classification-of-Full-Time-Results-Using-Random-Forests#variable-importance)
   - [Partial Dependence Plots](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/4.-Classification-of-Full-Time-Results-Using-Random-Forests#partial-dependence-plots)
-- [Conclusion](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/5.-Conclusion)
+- [Conclusions and Final Thoughts](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/5.-Conclusions-and-Final-Thoughts)
+  - [Which Statistics Are the Most Predictive of Match Results?](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/5.-Conclusions-and-Final-Thoughts#which-statistics-are-the-most-predictive-of-match-results)
+  - [Home Advantage](https://github.com/tara-nguyen/english-premier-league-random-forest-analysis/wiki/5.-Conclusions-and-Final-Thoughts#home-advantage)
 
 ---
 
