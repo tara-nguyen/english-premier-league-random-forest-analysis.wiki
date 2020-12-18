@@ -25,4 +25,4 @@
   - [Partial Dependence Plots](4.-Classification-of-Full-Time-Results-Using-Random-Forests#partial-dependence-plots)
 - [Conclusions and Final Thoughts](5.-Conclusions-and-Final-Thoughts)
   - [Which Statistics Are the Most Predictive of Match Results?](5.-Conclusions-and-Final-Thoughts#which-statistics-are-the-most-predictive-of-match-results)
-  - [Home Advantage](5.-Conclusions-and-Final-Thoughts#home-advantage)
+  - [The Home Advantage](5.-Conclusions-and-Final-Thoughts#the-home-advantage)
