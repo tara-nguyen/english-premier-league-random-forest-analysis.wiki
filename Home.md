@@ -2,7 +2,7 @@
 
 ### Author and Project Information
 
-- AUTHOR: [**TARA NGUYEN**](https://www.linkedin.com/in/nguyenthuyanh/)
+- AUTHOR: [**TARA NGUYEN**](https://www.linkedin.com/in/taranguyen264/)
 - Final project for the course *Introduction to Data Science* at UCLA Extension
 - Completed in December 2020
 
